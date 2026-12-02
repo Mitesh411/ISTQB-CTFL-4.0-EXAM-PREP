@@ -115,6 +115,7 @@ The ISTQB CTFL 4.0 syllabus covers six key areas:
 3.  **Mock Exams**
     -   CTFL 4.0 Online Mock Exam — Set A
     -   Practice exams from training providers
+    -   [QA-ace CTFL 4.0 Exam Simulator](https://qa-ace.com/en) — Timed mock exams, a preparation guide, and a free glossary.
 
 ## 💡 Pro Tips
 
